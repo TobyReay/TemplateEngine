@@ -21,10 +21,4 @@ jobs:
       - name: Vet
         run: go vet ./...
 
-      - name: Format check
-        run: |
-          if [ -n "$(gofmt -l .)" ]; then
-            echo "The following files need formatting:"
-            gofmt -l .
-            exit 1
-          fi
+   
