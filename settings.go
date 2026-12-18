@@ -1,6 +1,6 @@
 package TemplateEngine
 
 type Settings struct  {
-	startPrefix string
-	endPrefix string
+	StartPrefix string
+	EndPrefix string
 }

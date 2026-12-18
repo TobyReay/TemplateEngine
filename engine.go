@@ -40,7 +40,7 @@ func (e *Engine) DeleteAll() {
 func (e *Engine) Execute(s string) string {
 	output := s
 	for key, val := range e.vars {
-		placeholder := fmt.Sprintf("%s%s%s", e.settings.startPrefix, key, e.settings.endPrefix)
+		placeholder := fmt.Sprintf("%s%s%s", e.settings.StartPrefix, key, e.settings.EndPrefix)
 		output = strings.ReplaceAll(output, placeholder, stringValue(val))
 	}
 	return output

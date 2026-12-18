@@ -4,8 +4,8 @@ import "testing"
 
 // adjust this to match your real Settings type
 var testSettings = Settings{
-	startPrefix: "{{",
-	endPrefix:   "}}",
+	StartPrefix: "{{",
+	EndPrefix:   "}}",
 }
 
 func TestSetAndExecute(t *testing.T) {
